@@ -1,0 +1,47 @@
+{
+  "dependencies": {
+    "@dnd-kit/core": "file:/home/hatch/workspace/space-deps/khong-gian-chibi-3d-25-ky-nang-muse/c6418145041a6f844bc205f1a2a113202afa4b9265a2069f6e136c89d9ab915bf6611b3930bc298e8176aa98868d0b7c4bd028c6d215eb4decd06214a58e5e61.tgz",
+    "@dnd-kit/sortable": "file:/home/hatch/workspace/space-deps/khong-gian-chibi-3d-25-ky-nang-muse/fb1aa1988233bc060c19f0586276cab8d89c7d2b24e1192c6365dd989853f87002d359e2c7a7c70b3b54ebc8e8a0588c501d352b2dc5d05c8ebe11bf059ad692.tgz",
+    "@dnd-kit/utilities": "file:/home/hatch/workspace/space-deps/khong-gian-chibi-3d-25-ky-nang-muse/f8c28024439f6817b94a657ab77e29f3430c2a18ef533d2f46bbd525b3d3d16125cda389ff5c6cf83f8a0effad0ff344e6e8dfac284472c85de1f2e7d30a62aa.tgz",
+    "@hatch/space-sdk": "file:/opt/hatch/skills/spaces/ts-runtime/dist/space-sdk.tgz",
+    "@tanstack/react-query": "5.100.10",
+    "@types/three": "file:/home/hatch/workspace/space-deps/khong-gian-chibi-3d-25-ky-nang-muse/ca416d802a8d9d8d083ef0eba3b87ef5978b63eaa38145affaa12f52df3882b85e9ceeb41ea77885270713b55307d9ce43fdd033c9646cd13ee2f2a31295312a.tgz",
+    "drizzle-orm": "0.45.2",
+    "konva": "file:/home/hatch/workspace/space-deps/khong-gian-chibi-3d-25-ky-nang-muse/0fb6a9eaea29fc94361c43d42b632f401f28932f983e49f313b45bb13346233fcf495fb64bc1db6b747c67fb14ed5ba33aa75dde37365ae71f1d37c6b33b673d.tgz",
+    "lucide-react": "file:/home/hatch/workspace/space-deps/khong-gian-chibi-3d-25-ky-nang-muse/b79b52e386ea77cdb9cc05b8e54431a46d82bdc0b8bab3b09f64ebc121fcbbe323784fb53675a5e90a9e43fe8d76332a74eca0ca24fda7712fd29d4d2729318f.tgz",
+    "react": "19.2.5",
+    "react-dom": "19.2.5",
+    "recharts": "2.15.3",
+    "three": "file:/home/hatch/workspace/space-deps/khong-gian-chibi-3d-25-ky-nang-muse/a3eab2700319ae1f93b04d351aa594c5420a47500bd12f29abbcc3918390c3c1aa7d7f1bf15a022985281db8625f98feee1afc5ecb870d553afa09102502a0f7.tgz",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/bun": "1.4.2",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "tailwindcss": "4.1.13",
+    "tailwindcss-safe-area": "1.3.0",
+    "typescript": "5.6.3"
+  },
+  "name": "hatch-ts-space-khong-gian-chibi-3d-25-ky-nang-muse",
+  "overrides": {
+    "@dimforge/rapier3d-compat": "file:/home/hatch/workspace/space-deps/khong-gian-chibi-3d-25-ky-nang-muse/b9e90819eb72c08828a5f0fdee80cbe4f7de7b3905a4d87097395a11834e03437a82176c3af87f1d88d231e9394363b53d8bd148315ca85549978af8641c0ea3.tgz",
+    "@dnd-kit/accessibility": "file:/home/hatch/workspace/space-deps/khong-gian-chibi-3d-25-ky-nang-muse/d8ff9881a5c5fa046c222870c18d600ac412627bbd6728f6a72f246397c5bd4335aa6d96036bbadfd47a60d55f538196afe64ce66a84b1f1d964ba1138d6de9b.tgz",
+    "@tweenjs/tween.js": "file:/home/hatch/workspace/space-deps/khong-gian-chibi-3d-25-ky-nang-muse/bc99afbf017162e1a71766b146d3d8a1c6a0e8295b6f9612ee42cbf923bf4de545cc7a83216acd298b5cb0f3226e30f1f4ef9bbbea6c032f4d29f5a495ab2c50.tgz",
+    "@types/stats.js": "file:/home/hatch/workspace/space-deps/khong-gian-chibi-3d-25-ky-nang-muse/8c806f5964a10af941a8134866dd0a02c856a6f4a3864c2412ee1951c012a00be19ab800508dadd5d5eb8d22f8c5754b0781739cfac8b17de7297165fc3b78bc.tgz",
+    "@types/webxr": "file:/home/hatch/workspace/space-deps/khong-gian-chibi-3d-25-ky-nang-muse/87c7e011dfc3a684bd081ae31105d1f9d203adaa290047eee30615358dad10fc24eb4b2d3d686f64c7f8168a3915a92e43b1c56686bc59c79a5857abbcad8ebe.tgz",
+    "@webgpu/types": "file:/home/hatch/workspace/space-deps/khong-gian-chibi-3d-25-ky-nang-muse/960888e216ee2dc23dba79e6d9c2ffb6f09a414e39769d3170b589879b81ffd3011af200e05f17224ee74a205e83e2b8c56198c2064a9fcd0b984448e42c684c.tgz",
+    "fflate": "file:/home/hatch/workspace/space-deps/khong-gian-chibi-3d-25-ky-nang-muse/df5ccb8ce79426ab0fbc56de1f8d87b496d6b03d72ba8aa6c7caa406bdf8ac2ec56d66cdf11f30745c9da172dc4f6cccf8b8ce757671510e9eee572e6f9beea1.tgz",
+    "meshoptimizer": "file:/home/hatch/workspace/space-deps/khong-gian-chibi-3d-25-ky-nang-muse/21e6e22bbf6ca88cbe1381203abf82030f8a7bc840b295cacc177425d80498f1e20309af123d92e21d6b7efa3ea3f0677c461dfe300e83921e7888f39734a70e.tgz",
+    "tslib": "file:/home/hatch/workspace/space-deps/khong-gian-chibi-3d-25-ky-nang-muse/6b8531f552ae20c1ec392ec435b12aea12b66466084f6ed1b65d04e1e0fd2aac3184a89078c644ffdc5bdc8758c166923b220140b1318508170d3628882c6758.tgz"
+  },
+  "packageManager": "bun@1.3.10",
+  "private": true,
+  "scripts": {
+    "build": "bun run build:server && bun run build:client",
+    "build:client": "bun ./client/build.mjs",
+    "build:server": "cd server && bun build ./src/actions.ts --target=bun --outfile=./dist/actions.js",
+    "typecheck": "bun x tsc --noEmit -p client/tsconfig.json && bun x tsc --noEmit -p server/tsconfig.json"
+  },
+  "type": "module"
+}

@@ -1,0 +1,8 @@
+{
+  "description": "A chibi 3D workspace organizing 25 Muse skills into 5 departments, plus a Quản lý giao việc kanban room (dnd-kit) and a Xưởng hình Facebook room with 16 GitHub image tools over 5k stars and a Konva poster studio exporting Facebook-size PNGs.",
+  "entry": "client/dist/index.html",
+  "name": "Không Gian Chibi 3D — 25 Kỹ Năng Muse",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "khong-gian-chibi-3d-25-ky-nang-muse"
+}
